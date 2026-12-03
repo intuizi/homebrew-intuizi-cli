@@ -5,12 +5,12 @@
 class Intuizi < Formula
   desc "Official Intuizi CLI, a single-binary client for the Intuizi API v2"
   homepage "https://intuizi.com"
-  version "0.1.18"
+  version "0.1.19"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/intuizi/intuizi-cli/releases/download/v0.1.18/intuizi_0.1.18_darwin_amd64.tar.gz"
-      sha256 "2d528c1bb9fdf43a906d0f9bb6aa2ed134ba09b453143c9995769c7ee0cfe55b"
+      url "https://github.com/intuizi/intuizi-cli/releases/download/v0.1.19/intuizi_0.1.19_darwin_amd64.tar.gz"
+      sha256 "454692121a32e12789f1b92c1f2b79ff0eb38ac2eb2198439cd563dccee85b24"
 
       define_method(:install) do
         bin.install "intuizi"
@@ -18,8 +18,8 @@ class Intuizi < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/intuizi/intuizi-cli/releases/download/v0.1.18/intuizi_0.1.18_darwin_arm64.tar.gz"
-      sha256 "3a15635eafb666310e81aebd63dab24e67216d5985a5cc241054b394547110a2"
+      url "https://github.com/intuizi/intuizi-cli/releases/download/v0.1.19/intuizi_0.1.19_darwin_arm64.tar.gz"
+      sha256 "a6e583866526494b2272b2d86a6cd6c98dc538a6390d0ff6f2934171b29e3cc1"
 
       define_method(:install) do
         bin.install "intuizi"
@@ -30,16 +30,16 @@ class Intuizi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/intuizi/intuizi-cli/releases/download/v0.1.18/intuizi_0.1.18_linux_amd64.tar.gz"
-      sha256 "ddb22a0ada4789b6e1a0acfe61a75bea065adf6e9024edfe10784a838abbbf41"
+      url "https://github.com/intuizi/intuizi-cli/releases/download/v0.1.19/intuizi_0.1.19_linux_amd64.tar.gz"
+      sha256 "ee46a80965aea0178ee45eb6084051da01755889c377b73c3dcbe18e4d4efc07"
       define_method(:install) do
         bin.install "intuizi"
         generate_completions_from_executable(bin/"intuizi", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/intuizi/intuizi-cli/releases/download/v0.1.18/intuizi_0.1.18_linux_arm64.tar.gz"
-      sha256 "b92d668bffceb59c7766e071edecd535b67a858d2c6da34a9030ebff5a0c1d06"
+      url "https://github.com/intuizi/intuizi-cli/releases/download/v0.1.19/intuizi_0.1.19_linux_arm64.tar.gz"
+      sha256 "bb454fe9349e3f27a9f1e6ae3bd16786f561ad26e68132541c8ba7def86daa5d"
       define_method(:install) do
         bin.install "intuizi"
         generate_completions_from_executable(bin/"intuizi", "completion")
